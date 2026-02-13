@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Music Player</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: pink;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .player {
+            width: 280px;
+            background-color: #2c2c3a;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            color: white;
+        }
+
+        .cover {
+            width: 120px;
+            height: 120px;
+            background-color: #444;
+            border-radius: 50%;
+            margin: 0 auto 15px auto;
+        }
+
+        h2 {
+            margin: 10px 0 5px 0;
+            font-size: 18px;
+        }
+
+        .artist {
+            font-size: 14px;
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 5px;
+            background-color: #555;
+            margin-bottom: 20px;
+        }
+
+        .progress {
+            width: 50%;
+            height: 5px;
+            background-color: red;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        .btn {
+            width: 40px;
+            height: 40px;
+            background-color: #111;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="player">
+        <div class="cover"></div>
+
+        <h2>My Song</h2>
+        <div class="artist">Akilan</div>
+
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+
+        <div class="controls">
+            <div class="btn">⏮</div>
+            <div class="btn">▶</div>
+            <div class="btn">⏭</div>
+
+        </div>
+        </div>
+</body>
+
+</html>
